@@ -34,3 +34,7 @@ python seafusion_fusion.py
 ![训练曲线](training_curves.png)
 
 ![测试样例](fusion_results.png)
+
+## 初次实验权重
+
+[下载 SeAFusionLite 参数](https://raw.githubusercontent.com/MKYY-dev/extra02-pytorch-seafusion-fusion/main/weights/seafusion_fusion.pth)。使用根目录脚本中的 SeAFusionLite 类加载。此文件对应合成图像演示。真实 MSRS 微调权重见 [supplement](supplement/msrs_finetuned.pth)。
